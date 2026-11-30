@@ -100,7 +100,6 @@ function html(opcoes) {
 '</td></tr></table></body></html>';
 }
 
-/* Versão só texto (para quem não mostra HTML) */
 function texto(opcoes) {
   const siteUrl = ((opcoes && opcoes.siteUrl) || '').replace(/\/$/, '');
   return CONTEUDO.titulo + '\n\n' +

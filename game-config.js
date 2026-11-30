@@ -1,9 +1,5 @@
 'use strict';
-/* ============================================================
-   MINIGAME: RESPOSTAS (ficam SÓ no servidor, nunca vão para o navegador).
-   O código do cofre é formado pelos dígitos das etapas, na ordem das folhas (1, 2, 3, 4).
-   Se mudar uma resposta aqui, mude também a pista correspondente em public/js/minigame.js.
-   ============================================================ */
+
 module.exports = {
   etapas: {
     /* Folha 1: o jogador limpa a poeira de giz do quadro negro. */
